@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating cylinder_pipeline.egg-info
+writing cylinder_pipeline.egg-info/PKG-INFO
+writing dependency_links to cylinder_pipeline.egg-info/dependency_links.txt
+writing entry points to cylinder_pipeline.egg-info/entry_points.txt
+writing requirements to cylinder_pipeline.egg-info/requires.txt
+writing top-level names to cylinder_pipeline.egg-info/top_level.txt
+writing manifest file 'cylinder_pipeline.egg-info/SOURCES.txt'
+reading manifest file 'cylinder_pipeline.egg-info/SOURCES.txt'
+writing manifest file 'cylinder_pipeline.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/eva/ros2_ws/src/cylinder_pipeline/install/cylinder_pipeline/lib/python3.12/site-packages/cylinder-pipeline.egg-link (link to .)
+Installing cylinder_processor_node script to /home/eva/ros2_ws/src/cylinder_pipeline/install/cylinder_pipeline/lib/cylinder_pipeline
+
+Installed /home/eva/ros2_ws/src/cylinder_pipeline/build/cylinder_pipeline
+running symlink_data
+creating /home/eva/ros2_ws/src/cylinder_pipeline/install/cylinder_pipeline/share/ament_index
+creating /home/eva/ros2_ws/src/cylinder_pipeline/install/cylinder_pipeline/share/ament_index/resource_index
+creating /home/eva/ros2_ws/src/cylinder_pipeline/install/cylinder_pipeline/share/ament_index/resource_index/packages
+symbolically linking /home/eva/ros2_ws/src/cylinder_pipeline/build/cylinder_pipeline/resource/cylinder_pipeline -> /home/eva/ros2_ws/src/cylinder_pipeline/install/cylinder_pipeline/share/ament_index/resource_index/packages
+symbolically linking /home/eva/ros2_ws/src/cylinder_pipeline/build/cylinder_pipeline/package.xml -> /home/eva/ros2_ws/src/cylinder_pipeline/install/cylinder_pipeline/share/cylinder_pipeline

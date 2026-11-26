@@ -1,0 +1,2 @@
+[console_scripts]
+cylinder_processor_node = cylinder_pipeline.cylinder_processor_node:main
